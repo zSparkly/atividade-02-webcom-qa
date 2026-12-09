@@ -24,7 +24,7 @@ A vazão inclui a pausa configurada e a latência da rede. Este teste mede somen
 
 ## Validação na versão do professor
 
-O manifesto do ApacheJMeter.jar disponibilizado no Drive indica Apache JMeter 5.3. O plano JMX da entrega foi validado nessa versão com Java 8 (Eclipse Temurin 8u514).
+O manifesto do ApacheJMeter.jar disponibilizado no Drive indica Apache JMeter 5.3. O plano JMX da entrega foi validado com a instalação do JMeter 5.3 da Área de Trabalho de Daniel, usando Java 8 (Eclipse Temurin 8u514).
 
 Foi feita uma rodada curta com um usuário virtual e quatro iterações. As quatro requisições retornaram HTTP 200 e passaram nas asserções. As 796 amostras das rodadas de carga acima foram obtidas na versão 5.6.3 e permanecem identificadas separadamente.
 
