@@ -3,16 +3,17 @@
 Daniel de Oliveira Barreto Moura · UNIPÊ · Projeto prático, Parte II
 
 - [Plano de testes](PLANO.pdf)
-- [Casos e resultados no TestLink](testlink/relatorio-execucao-testlink.pdf)
+- [PDF de impressão do TestLink com os 16 casos](testlink/relatorio-execucao-testlink.pdf)
 - [Parecer e achados](PARECER.md)
-- [Execução aprovada no GitHub Actions](https://github.com/zSparkly/atividade-02-webcom-qa/actions/runs/48386619769)
+- [Execuções no GitHub Actions](https://github.com/zSparkly/atividade-02-webcom-qa/actions)
 - [Plano de performance JMeter](jmeter/webcom.jmx) e [resultado do bônus](jmeter/RESULTADO.md)
 
 ## Executar o Cypress
 
-Requer Node.js 22. Na raiz do repositório:
+Requer Node.js 22. A pasta reproducao contém a automação Cypress e os arquivos de apoio do TestLink. Na raiz do repositório, execute:
 
 ```sh
+cd reproducao
 npm ci
 npm test
 ```

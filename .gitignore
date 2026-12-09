@@ -7,3 +7,4 @@ __pycache__/
 .env
 testlink/.testlink-*.json
 cypress/results-final/
+reproducao/testlink/.testlink-*.json

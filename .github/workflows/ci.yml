@@ -5,9 +5,9 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/ci.yml'
-      - 'cypress/e2e/**'
-      - 'cypress.config.js'
-      - 'package*.json'
+      - 'reproducao/cypress/e2e/**'
+      - 'reproducao/cypress.config.js'
+      - 'reproducao/package*.json'
 permissions:
   contents: read
 concurrency:
@@ -23,12 +23,15 @@ jobs:
         with:
           node-version: '22'
           cache: npm
+          cache-dependency-path: reproducao/package-lock.json
       - run: npm ci
+        working-directory: reproducao
       - run: npm test -- --reporter junit --reporter-options "mochaFile=cypress/results/[hash].xml"
+        working-directory: reproducao
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: resultados-cypress
           path: |
-            cypress/results
-            cypress/screenshots
+            reproducao/cypress/results
+            reproducao/cypress/screenshots

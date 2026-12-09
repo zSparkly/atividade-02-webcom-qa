@@ -19,5 +19,5 @@ A vazão inclui a pausa configurada e a latência da rede. Este teste mede somen
 
 [Plano JMX](webcom.jmx)
 
-- Rodada 1 · [amostras JTL](rodada-1.jtl) · [estatísticas do dashboard](rodada-1-estatisticas.json)
-- Rodada 2 · [amostras JTL](rodada-2.jtl) · [estatísticas do dashboard](rodada-2-estatisticas.json)
+- Rodada 1 · [amostras JTL](evidencias/rodada-1.jtl) · [estatísticas do dashboard](evidencias/rodada-1-estatisticas.json)
+- Rodada 2 · [amostras JTL](evidencias/rodada-2.jtl) · [estatísticas do dashboard](evidencias/rodada-2-estatisticas.json)
