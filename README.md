@@ -8,6 +8,19 @@ Daniel de Oliveira Barreto Moura · UNIPÊ · Projeto prático, Parte II
 - [Execuções no GitHub Actions](https://github.com/zSparkly/atividade-02-webcom-qa/actions)
 - [Plano de performance JMeter](jmeter/webcom.jmx) e [resultado do bônus](jmeter/RESULTADO.md)
 
+## Cobertura por requisito
+
+Os 16 casos abaixo estão definidos no relatório do TestLink. O Cypress automatiza dois desses mesmos casos por requisito com os mesmos identificadores. No PRO-02, o Cypress segue o endereço do link **View Product** para validar a ficha. A interferência observada no clique está descrita no parecer.
+
+| Requisito | Casos no TestLink que também rodam no Cypress | Casos somente no TestLink |
+|---|---|---|
+| Registro de usuário | REG-01, REG-02 | REG-03, REG-04 |
+| Pesquisa e visualização de produtos | PRO-01, PRO-02 | PRO-03, PRO-04 |
+| Adição de itens ao carrinho | CAR-01, CAR-02 | CAR-03, CAR-04 |
+| Finalização da compra | CHK-01, CHK-02 | CHK-03, CHK-04 |
+
+O Cypress executa também **API-01** (listar produtos) e **API-02** (pesquisa sem termo), dois testes de backend adicionais.
+
 ## Executar o Cypress
 
 Requer Node.js 22. A pasta reproducao contém a automação Cypress e os arquivos de apoio do TestLink. Na raiz do repositório, execute:

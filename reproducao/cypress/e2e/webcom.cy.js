@@ -1,9 +1,9 @@
 const data = name => cy.get(`[data-qa="${name}"]`)
 const email = () => `webcom.qa.${Date.now()}.${Cypress._.random(100000, 999999)}@example.com`
 const password = 'TesteWeb123'
-function signup(address) {
+function signup(address, name = 'Ana QA') {
   cy.visit('/login')
-  data('signup-name').type('Ana QA')
+  data('signup-name').type(name)
   data('signup-email').type(address)
   data('signup-button').click()
 }
@@ -48,8 +48,9 @@ describe('WebCom', () => {
     disposable = email()
     account(disposable)
     cy.get('a[href="/logout"]').click()
-    signup(disposable)
+    signup(disposable, 'Bruno QA')
     cy.contains('Email Address already exist!').should('be.visible')
+    cy.get('[data-qa="create-account"]').should('not.exist')
   })
   it('PRO-01 encontra Blue Top pela pesquisa', () => {
     cy.visit('/products')
@@ -72,10 +73,13 @@ describe('WebCom', () => {
     add()
     cartRow().should('have.length', 1).and('contain.text', 'Blue Top').and('contain.text', 'Rs. 500')
     cartRow().find('.cart_quantity').should('contain.text', '1')
+    cartRow().find('.cart_price').should('contain.text', 'Rs. 500')
+    cartRow().find('.cart_total_price').should('contain.text', 'Rs. 500')
   })
   it('CAR-02 preserva quantidade e subtotal', () => {
     product()
     add(3)
+    cartRow().should('have.length', 1).and('contain.text', 'Blue Top')
     cartRow().find('.cart_quantity').should('contain.text', '3')
     cartRow().find('.cart_total_price').should('contain.text', '1500')
   })
@@ -84,6 +88,7 @@ describe('WebCom', () => {
     account(disposable)
     product()
     add()
+    cartRow().should('contain.text', 'Blue Top')
     cy.contains('Proceed To Checkout').click()
     cy.get('#address_delivery').should('contain.text', '10 Example Street')
     cy.contains('Place Order').click()
@@ -97,9 +102,12 @@ describe('WebCom', () => {
   it('CHK-02 solicita autenticação de visitante', () => {
     product()
     add()
+    cartRow().should('contain.text', 'Blue Top')
     cy.contains('Proceed To Checkout').click()
     cy.get('#checkoutModal').should('be.visible').within(() => {
       cy.contains('Register / Login').should('be.visible')
     })
+    cy.location('pathname').should('eq', '/view_cart')
+    data('pay-button').should('not.exist')
   })
 })
