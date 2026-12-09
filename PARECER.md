@@ -50,6 +50,8 @@ A evidência identifica a interferência de navegação observada. A causa dos d
 O ensaio registra a resposta observada. Ele não identifica a origem do HTTP 503 nem permite atribuí-lo à intensidade da carga.
 
 - [Resultados e dados do JMeter](jmeter/RESULTADO.md)
+Na rodada principal com JMeter 5.3, o catálogo registrou 1.000 requisições e 0 falhas. O relatório do JMeter registra os códigos HTTP e a latência observada.
+
 ## Nota de execução no GitHub Actions
 
 Na rodada de revisão, o teste REG-02 submeteu o formulário de cadastro com e-mail repetido. O WebCom exibiu a mensagem “This website is under heavy load (queue full)” no endereço /signup. A mensagem de duplicidade ficou indisponível nessa tentativa. O resultado é um bloqueio do ambiente observado na pipeline. No roteiro guiado no navegador, a mensagem de duplicidade já havia sido observada e registrada no TestLink.

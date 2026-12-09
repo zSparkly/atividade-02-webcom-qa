@@ -2,14 +2,14 @@
 <jmeterTestPlan version="1.2" properties="5.0" jmeter="5.3">
   <hashTree>
     <TestPlan guiclass="TestPlanGui" testclass="TestPlan" testname="WebCom | leitura do catálogo">
-      <stringProp name="TestPlan.comments">1000 GET por padrão, dois usuários virtuais e pausa de um segundo por usuário. Sem imagens ou gravações. Para se houver erro HTTP ou falha na asserção.</stringProp>
+      <stringProp name="TestPlan.comments">1000 GET por padrão, dois usuários virtuais e pausa de um segundo por usuário. Sem imagens ou gravações. Registra falhas isoladas. Aguarda em caso de HTTP 429/503 e encerra se o mesmo usuário receber três respostas consecutivas de indisponibilidade.</stringProp>
       <elementProp name="TestPlan.user_defined_variables" elementType="Arguments" guiclass="ArgumentsPanel" testclass="Arguments">
         <collectionProp name="Arguments.arguments"/>
       </elementProp>
     </TestPlan>
     <hashTree>
       <ThreadGroup guiclass="ThreadGroupGui" testclass="ThreadGroup" testname="Usuários e iterações do catálogo">
-        <stringProp name="ThreadGroup.on_sample_error">stoptest</stringProp>
+        <stringProp name="ThreadGroup.on_sample_error">continue</stringProp>
         <elementProp name="ThreadGroup.main_controller" elementType="LoopController" guiclass="LoopControlPanel" testclass="LoopController">
           <boolProp name="LoopController.continue_forever">false</boolProp>
           <stringProp name="LoopController.loops">${__P(iteracoes,500)}</stringProp>
@@ -31,6 +31,42 @@
           <ConstantTimer guiclass="ConstantTimerGui" testclass="ConstantTimer" testname="Pausa por usuário">
             <stringProp name="ConstantTimer.delay">1000</stringProp>
           </ConstantTimer>
+          <hashTree/>
+          <JSR223PostProcessor guiclass="TestBeanGUI" testclass="JSR223PostProcessor" testname="Pausa em caso de indisponibilidade">
+            <stringProp name="scriptLanguage">groovy</stringProp>
+            <stringProp name="cacheKey">true</stringProp>
+            <stringProp name="script"><![CDATA[
+String code = prev.getResponseCode()
+if (!(code in ['429', '503'])) {
+    vars.remove('webcomBusyStreak')
+    return
+}
+int streak = (vars.get('webcomBusyStreak') ?: '0').toInteger() + 1
+vars.put('webcomBusyStreak', streak.toString())
+if (streak >= 3) {
+    prev.setStopTest(true)
+    return
+}
+def retry = prev.getResponseHeaders().readLines().find { it.toLowerCase().startsWith('retry-after:') }
+long delay = 10L * streak
+if (retry) {
+    def value = retry.substring(retry.indexOf(':') + 1).trim()
+    try {
+        long seconds = value.isLong() ? value.toLong() :
+            java.time.Duration.between(java.time.Instant.now(),
+                java.time.ZonedDateTime.parse(value, java.time.format.DateTimeFormatter.RFC_1123_DATE_TIME).toInstant()).seconds
+        delay = Math.max(delay, seconds)
+    } catch (java.time.format.DateTimeParseException ignored) {
+        log.warn('Formato inesperado no cabeçalho Retry-After')
+    }
+}
+if (delay > 60) {
+    prev.setStopTest(true)
+    return
+}
+Thread.sleep(delay * 1000L)
+            ]]></stringProp>
+          </JSR223PostProcessor>
           <hashTree/>
           <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="Resposta HTTP 200">
             <collectionProp name="Asserion.test_strings"><stringProp name="49586">200</stringProp></collectionProp>

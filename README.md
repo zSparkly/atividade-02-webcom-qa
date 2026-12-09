@@ -2,11 +2,19 @@
 
 Daniel de Oliveira Barreto Moura · UNIPÊ · Projeto prático, Parte II
 
-- [Plano de testes](PLANO.pdf)
-- [PDF de impressão do TestLink com os 16 casos](testlink/relatorio-execucao-testlink.pdf)
-- [Parecer e achados](PARECER.md)
-- [Execuções no GitHub Actions](https://github.com/zSparkly/atividade-02-webcom-qa/actions)
-- [Plano de performance JMeter](jmeter/webcom.jmx) e [resultado do bônus](jmeter/RESULTADO.md)
+O projeto avalia o WebCom no site Automation Exercise. O convite de colaboração para faellima foi enviado. [Abrir o site avaliado](https://automationexercise.com/)
+
+## Roteiro de correção
+
+| Etapa do enunciado | O que conferir | Material |
+|---|---|---|
+| **Planejamento** | Plano de uma semana com escopo, estratégia, cobertura e contingências. | [Plano de testes em PDF](PLANO.pdf) |
+| **Projeto e execução funcional** | 16 roteiros concretos, quatro por requisito, com pré-condições, dados, ações, resultados esperados e observações da execução. | [Relatório de impressão do TestLink](testlink/relatorio-execucao-testlink.pdf) · [Matriz de cobertura](#cobertura-por-requisito) |
+| **Automação e CI** | Oito dos mesmos casos funcionais no Cypress e dois testes adicionais de API. | [Código Cypress](reproducao/cypress/e2e/) · [Workflow](.github/workflows/ci.yml) · [Execução da revisão no GitHub Actions](https://github.com/zSparkly/atividade-02-webcom-qa/actions/runs/48396228888) |
+| **Defeitos, melhorias e parecer** | Passos de reprodução, impacto e prioridade de cada achado. Decisão de liberação com ressalvas. | [Parecer e achados](PARECER.md) |
+| **Bônus de performance** | Leitura do catálogo no Apache JMeter 5.3 com 1.000 requisições HTTP, todas aprovadas. | [Plano JMX](jmeter/webcom.jmx) · [Resultado e evidências](jmeter/RESULTADO.md) |
+
+O relatório do TestLink reúne os casos e as execuções. As notas registram as observações feitas no navegador. O campo Execution Mode indica que o registro do resultado foi feito pela API do TestLink. O campo Execution type identifica o roteiro como manual.
 
 ## Cobertura por requisito
 
@@ -41,7 +49,7 @@ Abra `jmeter/webcom.jmx` no Apache JMeter 5.3 com Java 8 ou rode na raiz. A past
 jmeter -n -t jmeter/webcom.jmx -l webcom.jtl -e -o relatorio-jmeter
 ```
 
-O plano padrão faz 1.000 amostras HTTP de leitura de catálogo, com dois usuários, pausa de um segundo por usuário e parada em caso de erro. Para uma verificação curta, informe `-Jiteracoes=2`. O fluxo completo leva vários minutos.
+O plano padrão faz 1.000 amostras HTTP de leitura de catálogo, com dois usuários, pausa de um segundo por usuário e recuo ao receber HTTP 429 ou 503. Para uma verificação curta, informe `-Jiteracoes=2`. O fluxo completo leva vários minutos.
 
 ## Materiais do professor
 
