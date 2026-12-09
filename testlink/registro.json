@@ -1,0 +1,105 @@
+{
+  "projeto": "WebCom Parte II WEB2",
+  "id_projeto": 18,
+  "id_suite": 19,
+  "id_plano": 20,
+  "id_build": 2,
+  "casos": {
+    "REG-01": {
+      "caso_testlink": "WEB2-1",
+      "id_execucao": "6",
+      "status": "p",
+      "nota": "Conferência guiada no navegador. Conta criada e indicador Logged in as Ana QA exibido."
+    },
+    "REG-02": {
+      "caso_testlink": "WEB2-2",
+      "id_execucao": "7",
+      "status": "p",
+      "nota": "Conferência guiada no navegador. A página exibiu Email Address already exist!."
+    },
+    "REG-03": {
+      "caso_testlink": "WEB2-3",
+      "id_execucao": "4",
+      "status": "p",
+      "nota": "Conferência guiada no navegador. O navegador marcou o endereço como inválido e manteve /login."
+    },
+    "REG-04": {
+      "caso_testlink": "WEB2-4",
+      "id_execucao": "5",
+      "status": "p",
+      "nota": "Conferência guiada no navegador. A página permaneceu no formulário e o campo de senha indicou valor obrigatório."
+    },
+    "PRO-01": {
+      "caso_testlink": "WEB2-5",
+      "id_execucao": "8",
+      "status": "p",
+      "nota": "Conferência guiada no navegador. Blue Top apareceu na busca."
+    },
+    "PRO-02": {
+      "caso_testlink": "WEB2-6",
+      "id_execucao": "9",
+      "status": "p",
+      "nota": "Conferência guiada no navegador. Ficha aberta pelo endereço de View Product: Blue Top, Rs. 500 e categoria."
+    },
+    "PRO-03": {
+      "caso_testlink": "WEB2-7",
+      "id_execucao": "10",
+      "status": "p",
+      "nota": "Conferência guiada no navegador. Searched Products mostrou zero produtos."
+    },
+    "PRO-04": {
+      "caso_testlink": "WEB2-8",
+      "id_execucao": "11",
+      "status": "p",
+      "nota": "Conferência guiada no navegador. Men Tshirt apareceu sem Blue Top; sua ficha mostrou nome e preço."
+    },
+    "CAR-01": {
+      "caso_testlink": "WEB2-9",
+      "id_execucao": "12",
+      "status": "p",
+      "nota": "Conferência guiada no navegador. Blue Top, quantidade 1 e Rs. 500."
+    },
+    "CAR-02": {
+      "caso_testlink": "WEB2-10",
+      "id_execucao": "14",
+      "status": "p",
+      "nota": "Conferência guiada no navegador. Quantidade 3 e subtotal Rs. 1500."
+    },
+    "CAR-03": {
+      "caso_testlink": "WEB2-11",
+      "id_execucao": "13",
+      "status": "p",
+      "nota": "Conferência guiada no navegador. O item desapareceu e a mensagem Cart is empty! foi exibida."
+    },
+    "CAR-04": {
+      "caso_testlink": "WEB2-12",
+      "id_execucao": "15",
+      "status": "p",
+      "nota": "Conferência guiada no navegador. Duas linhas com Blue Top e Men Tshirt; uma unidade em cada."
+    },
+    "CHK-01": {
+      "caso_testlink": "WEB2-13",
+      "id_execucao": "19",
+      "status": "p",
+      "nota": "Conferência guiada no navegador. O WebCom exibiu a confirmação do pedido simulado: Congratulations! Your order has been confirmed!"
+    },
+    "CHK-02": {
+      "caso_testlink": "WEB2-14",
+      "id_execucao": "16",
+      "status": "p",
+      "nota": "Conferência guiada no navegador. O modal exibiu Register / Login e manteve o visitante no carrinho."
+    },
+    "CHK-03": {
+      "caso_testlink": "WEB2-15",
+      "id_execucao": "17",
+      "status": "p",
+      "nota": "Conferência guiada no navegador. Revisão exibiu destinatário, endereço, produto e total Rs. 500."
+    },
+    "CHK-04": {
+      "caso_testlink": "WEB2-16",
+      "id_execucao": "18",
+      "status": "p",
+      "nota": "Conferência guiada no navegador. O formulário permaneceu aberto e o número do cartão foi marcado como obrigatório."
+    }
+  }
+}

@@ -60,7 +60,7 @@ describe('WebCom', () => {
   })
   it('PRO-02 exibe os detalhes do Blue Top', () => {
     cy.visit('/products')
-    cy.get('a[href="/product_details/1"]').first().click()
+    cy.get('a[href="/product_details/1"]').first().invoke('attr', 'href').then(href => cy.visit(href))
     cy.get('.product-information').within(() => {
       cy.contains('h2', 'Blue Top').should('be.visible')
       cy.contains('Rs. 500').should('be.visible')
