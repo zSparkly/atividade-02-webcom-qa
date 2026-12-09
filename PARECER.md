@@ -50,3 +50,8 @@ A evidência identifica a interferência de navegação observada. A causa dos d
 O ensaio registra a resposta observada. Ele não identifica a origem do HTTP 503 nem permite atribuí-lo à intensidade da carga.
 
 - [Resultados e dados do JMeter](jmeter/RESULTADO.md)
+## Nota de execução no GitHub Actions
+
+Na rodada de revisão, o teste REG-02 submeteu o formulário de cadastro com e-mail repetido. O WebCom exibiu a mensagem “This website is under heavy load (queue full)” no endereço /signup. A mensagem de duplicidade ficou indisponível nessa tentativa. O resultado é um bloqueio do ambiente observado na pipeline. No roteiro guiado no navegador, a mensagem de duplicidade já havia sido observada e registrada no TestLink.
+
+- [Execução Cypress da revisão e histórico de tentativas](https://github.com/zSparkly/atividade-02-webcom-qa/actions/runs/48396228888)
