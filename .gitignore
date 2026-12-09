@@ -1,0 +1,9 @@
+node_modules/
+cypress/screenshots/
+cypress/videos/
+cypress/results/
+jmeter/runtime/
+__pycache__/
+.env
+testlink/.testlink-*.json
+cypress/results-final/

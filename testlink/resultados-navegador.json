@@ -1,0 +1,66 @@
+{
+  "REG-03": {
+    "status": "p",
+    "nota": "Conferência guiada no navegador. O navegador marcou o endereço como inválido e manteve /login."
+  },
+  "REG-04": {
+    "status": "p",
+    "nota": "Conferência guiada no navegador. A página permaneceu no formulário e o campo de senha indicou valor obrigatório."
+  },
+  "REG-01": {
+    "status": "p",
+    "nota": "Conferência guiada no navegador. Conta criada e indicador Logged in as Ana QA exibido."
+  },
+  "REG-02": {
+    "status": "p",
+    "nota": "Conferência guiada no navegador. A página exibiu Email Address already exist!."
+  },
+  "PRO-01": {
+    "status": "p",
+    "nota": "Conferência guiada no navegador. Blue Top apareceu na busca."
+  },
+  "PRO-02": {
+    "status": "p",
+    "nota": "Conferência guiada no navegador. Ficha aberta pelo endereço de View Product: Blue Top, Rs. 500 e categoria."
+  },
+  "PRO-03": {
+    "status": "p",
+    "nota": "Conferência guiada no navegador. Searched Products mostrou zero produtos."
+  },
+  "PRO-04": {
+    "status": "p",
+    "nota": "Conferência guiada no navegador. Men Tshirt apareceu sem Blue Top; sua ficha mostrou nome e preço."
+  },
+  "CAR-01": {
+    "status": "p",
+    "nota": "Conferência guiada no navegador. Blue Top, quantidade 1 e Rs. 500."
+  },
+  "CAR-03": {
+    "status": "p",
+    "nota": "Conferência guiada no navegador. O item desapareceu e a mensagem Cart is empty! foi exibida."
+  },
+  "CAR-02": {
+    "status": "p",
+    "nota": "Conferência guiada no navegador. Quantidade 3 e subtotal Rs. 1500."
+  },
+  "CAR-04": {
+    "status": "p",
+    "nota": "Conferência guiada no navegador. Duas linhas com Blue Top e Men Tshirt; uma unidade em cada."
+  },
+  "CHK-02": {
+    "status": "p",
+    "nota": "Conferência guiada no navegador. O modal exibiu Register / Login e manteve o visitante no carrinho."
+  },
+  "CHK-03": {
+    "status": "p",
+    "nota": "Conferência guiada no navegador. Revisão exibiu destinatário, endereço, produto e total Rs. 500."
+  },
+  "CHK-04": {
+    "status": "p",
+    "nota": "Conferência guiada no navegador. O formulário permaneceu aberto e o número do cartão foi marcado como obrigatório."
+  },
+  "CHK-01": {
+    "status": "p",
+    "nota": "Conferência guiada no navegador. O WebCom exibiu a confirmação do pedido simulado: Congratulations! Your order has been confirmed!"
+  }
+}
