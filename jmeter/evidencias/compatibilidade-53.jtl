@@ -1,0 +1,5 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1796847026762,1641,GET /api/productsList,200,OK,Usuários e iterações do catálogo 1-1,text,true,,6458,143,1,1,https://automationexercise.com/api/productsList,1638,0,876
+1796847029422,603,GET /api/productsList,200,OK,Usuários e iterações do catálogo 1-1,text,true,,6458,143,1,1,https://automationexercise.com/api/productsList,602,0,0
+1796847031032,674,GET /api/productsList,200,OK,Usuários e iterações do catálogo 1-1,text,true,,6455,143,1,1,https://automationexercise.com/api/productsList,673,0,0
+1796847032717,483,GET /api/productsList,200,OK,Usuários e iterações do catálogo 1-1,text,true,,6452,143,1,1,https://automationexercise.com/api/productsList,482,0,0

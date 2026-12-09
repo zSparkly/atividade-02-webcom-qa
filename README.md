@@ -22,7 +22,7 @@ A suíte tem oito casos de interface e dois de API. O workflow roda quando a aut
 
 ## Executar o JMeter
 
-Abra `jmeter/webcom.jmx` no Apache JMeter 5.6.3 ou rode na raiz. A pasta HTML deve ser nova ou vazia.
+Abra `jmeter/webcom.jmx` no Apache JMeter 5.3 com Java 8 ou rode na raiz. A pasta HTML deve ser nova ou vazia.
 
 ```sh
 jmeter -n -t jmeter/webcom.jmx -l webcom.jtl -e -o relatorio-jmeter
@@ -32,7 +32,7 @@ O plano padrão faz 1.000 amostras HTTP de leitura de catálogo, com dois usuár
 
 ## Materiais do professor
 
-[Softwares](https://drive.google.com/drive/folders/1_-FDlf0DLpcsg8gblZcm_Y2Zjhn6p7zU) contém a distribuição do JMeter. [Arquivo de CI](https://drive.google.com/drive/folders/1k4P3B0L2A7CTMz0-daQF0tfhG6gWh_AR) contém um exemplo de workflow GitHub Actions.
+[Softwares](https://drive.google.com/drive/folders/1_-FDlf0DLpcsg8gblZcm_Y2Zjhn6p7zU) contém a distribuição do JMeter 5.3. O manifesto do arquivo ApacheJMeter.jar identifica essa versão. [Arquivo de CI](https://drive.google.com/drive/folders/1k4P3B0L2A7CTMz0-daQF0tfhG6gWh_AR) contém um exemplo de workflow GitHub Actions.
 
 ## Uso de IA
 

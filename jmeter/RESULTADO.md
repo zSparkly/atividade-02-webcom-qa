@@ -21,3 +21,12 @@ A vazão inclui a pausa configurada e a latência da rede. Este teste mede somen
 
 - Rodada 1 · [amostras JTL](evidencias/rodada-1.jtl) · [estatísticas do dashboard](evidencias/rodada-1-estatisticas.json)
 - Rodada 2 · [amostras JTL](evidencias/rodada-2.jtl) · [estatísticas do dashboard](evidencias/rodada-2-estatisticas.json)
+
+## Validação na versão do professor
+
+O manifesto do ApacheJMeter.jar disponibilizado no Drive indica Apache JMeter 5.3. O plano JMX da entrega foi validado nessa versão com Java 8 (Eclipse Temurin 8u514).
+
+Foi feita uma rodada curta com um usuário virtual e quatro iterações. As quatro requisições retornaram HTTP 200 e passaram nas asserções. As 796 amostras das rodadas de carga acima foram obtidas na versão 5.6.3 e permanecem identificadas separadamente.
+
+- [Amostras do JMeter 5.3](evidencias/compatibilidade-53.jtl)
+- [Estatísticas da rodada no JMeter 5.3](evidencias/compatibilidade-53-estatisticas.json)
