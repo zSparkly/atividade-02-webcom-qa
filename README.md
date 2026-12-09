@@ -5,7 +5,7 @@ Daniel de Oliveira Barreto Moura · UNIPÊ · Projeto prático, Parte II
 - [Plano de testes](PLANO.pdf)
 - [Casos e resultados no TestLink](testlink/relatorio-execucao-testlink.pdf)
 - [Parecer e achados](PARECER.md)
-- [Testes automatizados no GitHub Actions](https://github.com/zSparkly/atividade-02-webcom-qa/actions)
+- [Execução aprovada no GitHub Actions](https://github.com/zSparkly/atividade-02-webcom-qa/actions/runs/48386619769)
 - [Plano de performance JMeter](jmeter/webcom.jmx) e [resultado do bônus](jmeter/RESULTADO.md)
 
 ## Executar o Cypress
@@ -17,7 +17,7 @@ npm ci
 npm test
 ```
 
-A suíte tem oito casos de interface e dois de API. O workflow roda em push na branch main ou por acionamento manual e arquiva os XMLs JUnit. O alvo é [Automation Exercise](https://automationexercise.com/). O checkout usa dados fictícios no cenário público de prática.
+A suíte tem oito casos de interface e dois de API. O workflow roda quando a automação muda na branch main ou por acionamento manual e arquiva os XMLs JUnit. O alvo é [Automation Exercise](https://automationexercise.com/). O checkout usa dados fictícios no cenário público de prática.
 
 ## Executar o JMeter
 

@@ -1,8 +1,8 @@
 # Parecer sobre o WebCom
 
-**Aprovado com Ressalvas** para os fluxos observados no ambiente de demonstração. Para produção, a recomendação depende de validar o fluxo no ambiente de destino sem a interferência descrita abaixo e com os controles de pagamento e segurança exigidos pelo produto.
+**Aprovado com Ressalvas.** Recomendo a liberação condicionada a tratar a lacuna de descrição no catálogo e verificar a navegação e a disponibilidade do catálogo em ambiente de destino. A confirmação de compra foi observada no checkout simulado. Uma liberação comercial também exige validar os controles de pagamento e segurança próprios do produto.
 
-Foram conferidos 16 casos concretos no navegador, quatro por requisito. Os resultados foram registrados no TestLink. As notas de execução identificam quando uma ficha foi aberta pelo endereço do link. O checkout foi simulado com dados fictícios. As verificações de API e as métricas de leitura do catálogo complementam a evidência funcional. O cenário JMeter mede somente a leitura de catálogo e não estabelece capacidade para o checkout.
+Foram conferidos 16 casos concretos no navegador, quatro por requisito. Os resultados foram registrados no TestLink por API. Por isso, o PDF nativo exibe Execution Mode: Automated para o registro, enquanto Execution type: Manual descreve os roteiros e as notas registram as observações do navegador. O Cypress foi executado em uma rodada separada. As notas de execução identificam quando uma ficha foi aberta pelo endereço do link. O checkout foi simulado com dados fictícios. Os dez testes Cypress (oito de interface e dois de API) passaram localmente. A execução verificada no GitHub Actions também concluiu com sucesso. As métricas de leitura do catálogo complementam a evidência funcional. O cenário JMeter mede somente a leitura de catálogo e não estabelece capacidade para o checkout.
 
 ## WEB-UX-01 · Intersticial publicitário interrompe navegação
 
@@ -18,3 +18,35 @@ Foram conferidos 16 casos concretos no navegador, quatro por requisito. Os resul
 | Melhoria | Evitar intersticiais em transições de catálogo e conta. Retestar os links em sessão nova e conferir se a próxima página se torna visível após um único clique. |
 
 A evidência identifica a interferência de navegação observada. A causa dos dois atrasos de View Product não foi isolada.
+
+## WEB-CAT-01 · Descrição ausente no resultado de busca
+
+| Campo | Registro |
+|---|---|
+| Ambiente | WebCom público, 09/12/2026 |
+| Requisito associado | Pesquisa e visualização de produtos |
+| Severidade / prioridade | Média / média. Nome e preço permitem continuar, mas falta informação prevista pelo requisito. |
+| Passos | Abrir Products, pesquisar Blue Top e conferir os dados apresentados no cartão de resultado. |
+| Esperado | Exibir nome, preço e descrição do produto. |
+| Observado | O resultado mostrou Blue Top e Rs. 500. O cartão retornado não apresentou texto descritivo. A ficha confirmou nome, preço e atributos de catálogo. |
+| Impacto | O usuário tem menos elementos para avaliar o produto durante a busca. |
+| Melhoria e confirmação | Incluir uma descrição curta no resultado e repetir a pesquisa. O critério fica atendido quando o texto descritivo aparecer junto ao nome e ao preço. |
+
+- [Busca por Blue Top](https://automationexercise.com/products?search=Blue%20Top)
+- [Ficha de Blue Top](https://automationexercise.com/product_details/1)
+## WEB-PERF-01 · HTTP 503 durante leitura repetida do catálogo
+
+| Campo | Registro |
+|---|---|
+| Ambiente | WebCom público, Apache JMeter 5.6.3, 09/12/2026 |
+| Requisito associado | Pesquisa e visualização de produtos |
+| Severidade / prioridade | Média / alta para investigação antes da liberação. |
+| Passos | Executar o plano JMX de leitura do catálogo com a configuração padrão. Conferir os códigos HTTP no JTL. |
+| Esperado | A API responde 200 e inclui o catálogo enquanto o serviço estiver disponível. |
+| Observado | Na rodada de dois usuários, duas respostas 503 interromperam o plano após 737 amostras. A rodada complementar, com um usuário, parou em novo HTTP 503. Somadas, foram 796 amostras e três falhas. |
+| Impacto | A lista de produtos pode ficar indisponível durante uma falha transitória. |
+| Próxima verificação | Correlacionar os horários do JTL com os registros do serviço e confirmar a disponibilidade no ambiente de destino. |
+
+O ensaio registra a resposta observada. Ele não identifica a origem do HTTP 503 nem permite atribuí-lo à intensidade da carga.
+
+- [Resultados e dados do JMeter](jmeter/RESULTADO.md)

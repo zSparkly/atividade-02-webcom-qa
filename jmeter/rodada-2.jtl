@@ -1,0 +1,66 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1796844731618,2140,GET /api/productsList,200,OK,Usuários e iterações do catálogo 1-1,text,true,,6459,141,1,1,https://automationexercise.com/api/productsList,2134,0,1348
+1796844734770,378,GET /api/productsList,200,OK,Usuários e iterações do catálogo 1-1,text,true,,6455,141,1,1,https://automationexercise.com/api/productsList,376,0,0
+1796844736154,558,GET /api/productsList,200,OK,Usuários e iterações do catálogo 1-1,text,true,,6465,141,1,1,https://automationexercise.com/api/productsList,557,0,0
+1796844737720,392,GET /api/productsList,200,OK,Usuários e iterações do catálogo 1-1,text,true,,6464,141,1,1,https://automationexercise.com/api/productsList,392,0,0
+1796844739114,512,GET /api/productsList,200,OK,Usuários e iterações do catálogo 1-1,text,true,,6461,141,1,1,https://automationexercise.com/api/productsList,511,0,0
+1796844740634,488,GET /api/productsList,200,OK,Usuários e iterações do catálogo 1-1,text,true,,6460,141,1,1,https://automationexercise.com/api/productsList,487,0,0
+1796844742124,382,GET /api/productsList,200,OK,Usuários e iterações do catálogo 1-1,text,true,,6459,141,1,1,https://automationexercise.com/api/productsList,381,0,0
+1796844743519,483,GET /api/productsList,200,OK,Usuários e iterações do catálogo 1-1,text,true,,6457,141,1,1,https://automationexercise.com/api/productsList,482,0,0
+1796844745007,1019,GET /api/productsList,200,OK,Usuários e iterações do catálogo 1-1,text,true,,6455,141,1,1,https://automationexercise.com/api/productsList,1018,0,0
+1796844747033,569,GET /api/productsList,200,OK,Usuários e iterações do catálogo 1-1,text,true,,6453,141,1,1,https://automationexercise.com/api/productsList,568,0,0
+1796844748616,1193,GET /api/productsList,200,OK,Usuários e iterações do catálogo 1-1,text,true,,6458,141,1,1,https://automationexercise.com/api/productsList,1193,0,0
+1796844750812,1011,GET /api/productsList,200,OK,Usuários e iterações do catálogo 1-1,text,true,,6461,141,1,1,https://automationexercise.com/api/productsList,1011,0,0
+1796844752840,371,GET /api/productsList,200,OK,Usuários e iterações do catálogo 1-1,text,true,,6453,141,1,1,https://automationexercise.com/api/productsList,371,0,0
+1796844754222,374,GET /api/productsList,200,OK,Usuários e iterações do catálogo 1-1,text,true,,6454,141,1,1,https://automationexercise.com/api/productsList,374,0,0
+1796844755604,363,GET /api/productsList,200,OK,Usuários e iterações do catálogo 1-1,text,true,,6468,141,1,1,https://automationexercise.com/api/productsList,363,0,0
+1796844756970,854,GET /api/productsList,200,OK,Usuários e iterações do catálogo 1-1,text,true,,6459,141,1,1,https://automationexercise.com/api/productsList,854,0,0
+1796844758836,1073,GET /api/productsList,200,OK,Usuários e iterações do catálogo 1-1,text,true,,6457,141,1,1,https://automationexercise.com/api/productsList,1072,0,0
+1796844760911,595,GET /api/productsList,200,OK,Usuários e iterações do catálogo 1-1,text,true,,6461,141,1,1,https://automationexercise.com/api/productsList,594,0,0
+1796844762520,579,GET /api/productsList,200,OK,Usuários e iterações do catálogo 1-1,text,true,,6463,141,1,1,https://automationexercise.com/api/productsList,577,0,0
+1796844764109,417,GET /api/productsList,200,OK,Usuários e iterações do catálogo 1-1,text,true,,6461,141,1,1,https://automationexercise.com/api/productsList,416,0,0
+1796844765530,357,GET /api/productsList,200,OK,Usuários e iterações do catálogo 1-1,text,true,,6471,141,1,1,https://automationexercise.com/api/productsList,357,0,0
+1796844766899,514,GET /api/productsList,200,OK,Usuários e iterações do catálogo 1-1,text,true,,6459,141,1,1,https://automationexercise.com/api/productsList,514,0,0
+1796844768420,377,GET /api/productsList,200,OK,Usuários e iterações do catálogo 1-1,text,true,,6461,141,1,1,https://automationexercise.com/api/productsList,377,0,0
+1796844769800,417,GET /api/productsList,200,OK,Usuários e iterações do catálogo 1-1,text,true,,6465,141,1,1,https://automationexercise.com/api/productsList,417,0,0
+1796844771226,485,GET /api/productsList,200,OK,Usuários e iterações do catálogo 1-1,text,true,,6459,141,1,1,https://automationexercise.com/api/productsList,484,0,0
+1796844772714,357,GET /api/productsList,200,OK,Usuários e iterações do catálogo 1-1,text,true,,6468,141,1,1,https://automationexercise.com/api/productsList,357,0,0
+1796844774078,357,GET /api/productsList,200,OK,Usuários e iterações do catálogo 1-1,text,true,,6467,141,1,1,https://automationexercise.com/api/productsList,357,0,0
+1796844775442,602,GET /api/productsList,200,OK,Usuários e iterações do catálogo 1-1,text,true,,6463,141,1,1,https://automationexercise.com/api/productsList,602,0,0
+1796844777053,386,GET /api/productsList,200,OK,Usuários e iterações do catálogo 1-1,text,true,,6461,141,1,1,https://automationexercise.com/api/productsList,386,0,0
+1796844778450,391,GET /api/productsList,200,OK,Usuários e iterações do catálogo 1-1,text,true,,6459,141,1,1,https://automationexercise.com/api/productsList,391,0,0
+1796844779849,540,GET /api/productsList,200,OK,Usuários e iterações do catálogo 1-1,text,true,,6459,141,1,1,https://automationexercise.com/api/productsList,540,0,0
+1796844781393,357,GET /api/productsList,200,OK,Usuários e iterações do catálogo 1-1,text,true,,6461,141,1,1,https://automationexercise.com/api/productsList,357,0,0
+1796844782757,417,GET /api/productsList,200,OK,Usuários e iterações do catálogo 1-1,text,true,,6461,141,1,1,https://automationexercise.com/api/productsList,417,0,0
+1796844784189,372,GET /api/productsList,200,OK,Usuários e iterações do catálogo 1-1,text,true,,6455,141,1,1,https://automationexercise.com/api/productsList,372,0,0
+1796844785571,703,GET /api/productsList,200,OK,Usuários e iterações do catálogo 1-1,text,true,,6469,141,1,1,https://automationexercise.com/api/productsList,702,0,0
+1796844787275,365,GET /api/productsList,200,OK,Usuários e iterações do catálogo 1-1,text,true,,6456,141,1,1,https://automationexercise.com/api/productsList,365,0,0
+1796844788645,444,GET /api/productsList,200,OK,Usuários e iterações do catálogo 1-1,text,true,,6459,141,1,1,https://automationexercise.com/api/productsList,444,0,0
+1796844790101,427,GET /api/productsList,200,OK,Usuários e iterações do catálogo 1-1,text,true,,6453,141,1,1,https://automationexercise.com/api/productsList,427,0,0
+1796844791543,1164,GET /api/productsList,200,OK,Usuários e iterações do catálogo 1-1,text,true,,6460,141,1,1,https://automationexercise.com/api/productsList,1164,0,0
+1796844793720,1396,GET /api/productsList,200,OK,Usuários e iterações do catálogo 1-1,text,true,,6461,141,1,1,https://automationexercise.com/api/productsList,1396,0,171
+1796844796128,765,GET /api/productsList,200,OK,Usuários e iterações do catálogo 1-1,text,true,,6460,141,1,1,https://automationexercise.com/api/productsList,764,0,0
+1796844797909,571,GET /api/productsList,200,OK,Usuários e iterações do catálogo 1-1,text,true,,6460,141,1,1,https://automationexercise.com/api/productsList,570,0,0
+1796844799492,356,GET /api/productsList,200,OK,Usuários e iterações do catálogo 1-1,text,true,,6463,141,1,1,https://automationexercise.com/api/productsList,354,0,0
+1796844800853,750,GET /api/productsList,200,OK,Usuários e iterações do catálogo 1-1,text,true,,6459,141,1,1,https://automationexercise.com/api/productsList,749,0,0
+1796844802607,599,GET /api/productsList,200,OK,Usuários e iterações do catálogo 1-1,text,true,,6462,141,1,1,https://automationexercise.com/api/productsList,598,0,0
+1796844804219,391,GET /api/productsList,200,OK,Usuários e iterações do catálogo 1-1,text,true,,6456,141,1,1,https://automationexercise.com/api/productsList,390,0,0
+1796844805617,354,GET /api/productsList,200,OK,Usuários e iterações do catálogo 1-1,text,true,,6453,141,1,1,https://automationexercise.com/api/productsList,353,0,0
+1796844806983,1021,GET /api/productsList,200,OK,Usuários e iterações do catálogo 1-1,text,true,,6460,141,1,1,https://automationexercise.com/api/productsList,1020,0,0
+1796844809008,655,GET /api/productsList,200,OK,Usuários e iterações do catálogo 1-1,text,true,,6470,141,1,1,https://automationexercise.com/api/productsList,654,0,0
+1796844810672,354,GET /api/productsList,200,OK,Usuários e iterações do catálogo 1-1,text,true,,6455,141,1,1,https://automationexercise.com/api/productsList,354,0,0
+1796844812037,361,GET /api/productsList,200,OK,Usuários e iterações do catálogo 1-1,text,true,,6457,141,1,1,https://automationexercise.com/api/productsList,361,0,0
+1796844813404,693,GET /api/productsList,200,OK,Usuários e iterações do catálogo 1-1,text,true,,6457,141,1,1,https://automationexercise.com/api/productsList,693,0,0
+1796844815109,420,GET /api/productsList,200,OK,Usuários e iterações do catálogo 1-1,text,true,,6457,141,1,1,https://automationexercise.com/api/productsList,419,0,0
+1796844816538,794,GET /api/productsList,200,OK,Usuários e iterações do catálogo 1-1,text,true,,6463,141,1,1,https://automationexercise.com/api/productsList,794,0,0
+1796844818334,1365,GET /api/productsList,200,OK,Usuários e iterações do catálogo 1-1,text,true,,6467,141,1,1,https://automationexercise.com/api/productsList,1364,0,0
+1796844820700,1392,GET /api/productsList,200,OK,Usuários e iterações do catálogo 1-1,text,true,,6460,141,1,1,https://automationexercise.com/api/productsList,1391,0,0
+1796844823098,1336,GET /api/productsList,200,OK,Usuários e iterações do catálogo 1-1,text,true,,6465,141,1,1,https://automationexercise.com/api/productsList,1335,0,0
+1796844825436,864,GET /api/productsList,200,OK,Usuários e iterações do catálogo 1-1,text,true,,6465,141,1,1,https://automationexercise.com/api/productsList,863,0,0
+1796844827310,330,GET /api/productsList,503,Service Unavailable,Usuários e iterações do catálogo 1-1,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[503]]]
+
+****** comparison: [[[200]]]
+
+/",1451,141,1,1,https://automationexercise.com/api/productsList,330,0,0
